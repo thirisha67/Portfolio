@@ -1,0 +1,1 @@
+This is my personal portfolio website built using HTML and CSS to showcase my skills, projects, education, and achievements. The website features a clean, modern, and fully responsive design that works smoothly across devices. It serves as a digital resume to highlight my technical expertise, creativity, and passion for web development.
